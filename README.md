@@ -1,1 +1,0 @@
-# shopsence-server
